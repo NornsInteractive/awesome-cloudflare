@@ -28,6 +28,12 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 
 [Awesome Cloudflare Online Navigation](https://cloudflare.chuhai.tools)
 
+## How to use this catalog
+
+This is a mirror/fork of [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare), a curated list of Cloudflare-oriented open-source tools, not an installable application or universal deployment button. Original language versions, project links, logo, contributors and maintenance status are preserved. Pick a category (blog, file sharing, monitoring or developer tools), visit its source repository, and check license, recent maintenance, required Cloudflare resources and billing. Test one authorized project with synthetic data before any production decision. A directory listing does not prove availability, cost or security; upstream APIs and free tiers can change.
+
+No dependencies or Cloudflare account are needed to read this README. Follow the individual project's official documentation only when deploying it, keep secrets private and do not use networking projects to bypass access controls you are not authorized to cross. Contributions should retain attribution and use the existing table structure with verified source/documentation links; retain the current language variants.
+
 ## Contents
 
 - [](#)
